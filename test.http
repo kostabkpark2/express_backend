@@ -9,6 +9,9 @@ get http://localhost:3000/qs?p1=aa&p2=bb
 ###
 get http://localhost:3000/hello
 
+###
+get http://localhost:3000/nations
+
 ### 
 post http://localhost:3000/post-req
 Content-Type: application/json; charset=UTF-8
@@ -16,4 +19,14 @@ Content-Type: application/json; charset=UTF-8
 {
     "name" : "홍길동",
     "age" : 20
+}
+
+### 
+post http://localhost:3000/nations
+Content-Type: application/json; charset=UTF-8
+
+{
+    "name" : "독일",
+    "capital" : "베를린",
+    "population" : 83510000
 }
